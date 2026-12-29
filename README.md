@@ -2,6 +2,8 @@
 
 一个**无需登录、自由进入**的网页静心小游戏。入寺、访道、进堂，或只是坐一会儿。
 
+- **公开访问**：<https://junci003.github.io/yinian/>（GitHub Pages，手机与电脑均可直接打开）
+- **源码仓库**：<https://github.com/junci003/yinian>
 - 四处文化场景：**佛寺 · 听钟**、**道观 · 问云**、**教堂 · 沐光**、**静心室 · 一息**
 - 免费仪式：静坐、三拜、三叩首、跪祷、三息、祷告、祈愿、放下
 - 心愿默认**只保存在当前浏览器**，不公开、不上传、不排行
@@ -25,7 +27,7 @@ npm run preview   # http://127.0.0.1:4173
 npm run test:e2e  # 构建并运行 Playwright 端到端测试
 ```
 
-本机已生成的生产预览：`http://127.0.0.1:4173/`（仅在预览进程运行时有效）。
+线上版本：<https://junci003.github.io/yinian/>。本机生产预览：`http://127.0.0.1:4173/`（仅在预览进程运行时有效）。
 
 ## 功能与交互
 
@@ -73,7 +75,7 @@ npm run test:e2e  # 构建并运行 Playwright 端到端测试
 - **GitHub Pages**：仓库已带 `.github/workflows/deploy.yml`。推送到 `main` 后，在仓库 Settings → Pages → Source 选择 **GitHub Actions**，工作流会构建并发布。建议在仓库名 `yinian` 下发布，地址形如 `https://<用户名>.github.io/yinian/`。
 - **Vercel / Cloudflare Pages / 对象存储静态托管**：构建命令 `npm run build`，输出目录 `dist`。
 - 中国大陆服务器需要对域名做 ICP 备案（通常还涉及公安联网备案），并完成所在地对互联网信息服务、支付与内容的要求；纯静态托管在境外也不等于自动合规，详见上线清单。
-- 社交分享图默认写的是相对路径 `./og-cover.png`；上线后建议改成你的绝对地址，并补上 `og:url`。
+- 社交分享图与 `og:url` 已按当前公开网址写成绝对地址；若改用自定义域名或别处部署，记得同步修改 `index.html` 里的这两处链接。
 
 ## 目录结构
 
