@@ -1,0 +1,22 @@
+{
+  "name": "一念 · 静心祈愿",
+  "short_name": "一念",
+  "description": "一个无需登录、自由进入的网页静心小游戏。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2ecdf",
+  "theme_color": "#10231f",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
